@@ -1,0 +1,135 @@
+{
+  "method": "python_stream",
+  "csv": "D:\\de-w1-0321945\\data\\sales_321945.csv",
+  "row_count": 1082455,
+  "unconvertible_rows": 3265,
+  "corrected_rows": 3265,
+  "grand_total": 35889047.02,
+  "elapsed_seconds": 4.8241,
+  "baseline_rss_mb": 47.36,
+  "peak_rss_mb": 47.58,
+  "tracemalloc_elapsed_seconds": 18.0921,
+  "tracemalloc_peak_mb": 0.08,
+  "groups": [
+    {
+      "category": "avto",
+      "store": "Bakı, Nərimanov",
+      "total_amount": 1506047.52
+    },
+    {
+      "category": "avto",
+      "store": "Gəncə",
+      "total_amount": 1514307.72
+    },
+    {
+      "category": "avto",
+      "store": "Sumqayıt",
+      "total_amount": 1475927.34
+    },
+    {
+      "category": "avto",
+      "store": "Şəki",
+      "total_amount": 1487834.2
+    },
+    {
+      "category": "idman",
+      "store": "Bakı, Nərimanov",
+      "total_amount": 1475398.19
+    },
+    {
+      "category": "idman",
+      "store": "Gəncə",
+      "total_amount": 1499337.84
+    },
+    {
+      "category": "idman",
+      "store": "Sumqayıt",
+      "total_amount": 1502976.22
+    },
+    {
+      "category": "idman",
+      "store": "Şəki",
+      "total_amount": 1507798.78
+    },
+    {
+      "category": "kitab",
+      "store": "Bakı, Nərimanov",
+      "total_amount": 1504404.74
+    },
+    {
+      "category": "kitab",
+      "store": "Gəncə",
+      "total_amount": 1501293.31
+    },
+    {
+      "category": "kitab",
+      "store": "Sumqayıt",
+      "total_amount": 1486628.56
+    },
+    {
+      "category": "kitab",
+      "store": "Şəki",
+      "total_amount": 1495435.68
+    },
+    {
+      "category": "kosmetika",
+      "store": "Bakı, Nərimanov",
+      "total_amount": 1502644.89
+    },
+    {
+      "category": "kosmetika",
+      "store": "Gəncə",
+      "total_amount": 1485877.74
+    },
+    {
+      "category": "kosmetika",
+      "store": "Sumqayıt",
+      "total_amount": 1510308.07
+    },
+    {
+      "category": "kosmetika",
+      "store": "Şəki",
+      "total_amount": 1473408.57
+    },
+    {
+      "category": "mebel",
+      "store": "Bakı, Nərimanov",
+      "total_amount": 1495584.82
+    },
+    {
+      "category": "mebel",
+      "store": "Gəncə",
+      "total_amount": 1487233.52
+    },
+    {
+      "category": "mebel",
+      "store": "Sumqayıt",
+      "total_amount": 1478729.22
+    },
+    {
+      "category": "mebel",
+      "store": "Şəki",
+      "total_amount": 1477328.73
+    },
+    {
+      "category": "ərzaq",
+      "store": "Bakı, Nərimanov",
+      "total_amount": 1502448.67
+    },
+    {
+      "category": "ərzaq",
+      "store": "Gəncə",
+      "total_amount": 1512357.14
+    },
+    {
+      "category": "ərzaq",
+      "store": "Sumqayıt",
+      "total_amount": 1492961.99
+    },
+    {
+      "category": "ərzaq",
+      "store": "Şəki",
+      "total_amount": 1512773.56
+    }
+  ]
+}

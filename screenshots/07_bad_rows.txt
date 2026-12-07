@@ -1,0 +1,31 @@
+PS D:\de-w1-0321945> whoami
+win-bqb9rr6cjhg\user
+PS D:\de-w1-0321945> date
+2026-12-07 12:29:06
+PS D:\de-w1-0321945> Write-Output "Tələbə ID: 0321945"
+Tələbə ID: 0321945
+
+PS D:\de-w1-0321945> python src\bad_row_analysis.py
+CSV: D:\de-w1-0321945\data\sales_321945.csv
+Sətir sayı:                     1,082,455
+Ədədə çevrilməyən sətir:        3,265 (0.3016%)
+Onların düzgün cəmi:            108,300.85
+Orta səhv sətir məbləği:        33.17
+Düzgün ümumi məbləğ:            35,889,047.02
+Səhv sətirlər atılsa:           35,780,746.17
+Fərq:                           108,300.85 (0.3018%)
+Ən böyük qrup fərqi:            idman | Gəncə: 5,327.87
+Vergüllü store sətri:           270,615
+Vergüllü amount sətri:          3,265
+
+Xam CSV nümunəsi (store dırnaq içində):
+  5,idman,"Bakı, Nərimanov",9.05,2026-03-11
+
+Səhv sətir nümunələri:
+  id=21, amount='7,25', store='Gəncə'
+  id=818, amount='10,16', store='Bakı, Nərimanov'
+  id=903, amount='38,57', store='Gəncə'
+  id=1175, amount='43,84', store='Gəncə'
+  id=1609, amount='3,63', store='Sumqayıt'
+
+JSON: D:\de-w1-0321945\results\bad_row_analysis.json

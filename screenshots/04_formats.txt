@@ -1,0 +1,42 @@
+PS D:\de-w1-0321945> whoami
+win-bqb9rr6cjhg\user
+PS D:\de-w1-0321945> date
+2026-12-07 12:28:52
+PS D:\de-w1-0321945> Write-Output "Tələbə ID: 0321945"
+Tələbə ID: 0321945
+
+PS D:\de-w1-0321945> python src\format_conversion.py
+CSV: D:\de-w1-0321945\data\sales_321945.csv (46.12 MB)
+Ölçmə: 1 istiləşmə + 3 keçid
+
+JSON Lines yazılır...
+  orta: 12.683 s
+Parquet (snappy) yazılır...
+  orta: 1.393 s
+Parquet (zstd) yazılır...
+  orta: 1.296 s
+
+Oxuma vaxtları ölçülür...
+
+format                 size MB   write s    full s   amount s
+--------------------------------------------------------------
+CSV                      46.12         -     2.048      2.034
+JSON Lines               99.69    12.683     6.963      6.315
+Parquet (snappy)          9.85     1.393     0.046      0.006
+Parquet (zstd)            6.40     1.296     0.045      0.007
+
+Ümumi məbləğ yoxlaması:
+  CSV                       35,889,047.02 (1,082,455 sətir)
+  JSON Lines                35,889,047.02 (1,082,455 sətir)
+  Parquet (snappy)          35,889,047.02 (1,082,455 sətir)
+  Parquet (zstd)            35,889,047.02 (1,082,455 sətir)
+  Bütün yuvarlaqlaşdırılmış cəmlər eynidir: True
+
+Parquet metadata (row group səviyyəsində):
+  snappy: 5 row group, 1,082,455 sətir, 9.85 MB
+    ilk row group: amount min=0.18, max=1483.38, compression=SNAPPY
+  zstd: 5 row group, 1,082,455 sətir, 6.40 MB
+    ilk row group: amount min=0.18, max=1483.38, compression=ZSTD
+
+JSON: D:\de-w1-0321945\results\format_benchmark.json
+CSV:  D:\de-w1-0321945\results\format_benchmark.csv

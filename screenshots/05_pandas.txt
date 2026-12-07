@@ -1,0 +1,47 @@
+PS D:\de-w1-0321945> whoami
+win-bqb9rr6cjhg\user
+PS D:\de-w1-0321945> date
+2026-12-07 12:28:58
+PS D:\de-w1-0321945> Write-Output "Tələbə ID: 0321945"
+Tələbə ID: 0321945
+
+PS D:\de-w1-0321945> python src\pandas_aggregation.py
+CSV: D:\de-w1-0321945\data\sales_321945.csv
+chunksize: 200,000
+
+Sətir sayı:                 1,082,455
+Ədədə çevrilməyən sətir:    3,265
+Düzəlişdən sonra qalan:     0
+Ümumi məbləğ:               35,889,047.02
+Keçid vaxtı:                2.733 s
+Pik RSS:                    173.40 MB
+
+category     store                    total_amount
+----------------------------------------------------
+avto         Bakı, Nərimanov          1,506,047.52
+avto         Gəncə                    1,514,307.72
+avto         Sumqayıt                 1,475,927.34
+avto         Şəki                     1,487,834.20
+idman        Bakı, Nərimanov          1,475,398.19
+idman        Gəncə                    1,499,337.84
+idman        Sumqayıt                 1,502,976.22
+idman        Şəki                     1,507,798.78
+kitab        Bakı, Nərimanov          1,504,404.74
+kitab        Gəncə                    1,501,293.31
+kitab        Sumqayıt                 1,486,628.56
+kitab        Şəki                     1,495,435.68
+kosmetika    Bakı, Nərimanov          1,502,644.89
+kosmetika    Gəncə                    1,485,877.74
+kosmetika    Sumqayıt                 1,510,308.07
+kosmetika    Şəki                     1,473,408.57
+mebel        Bakı, Nərimanov          1,495,584.82
+mebel        Gəncə                    1,487,233.52
+mebel        Sumqayıt                 1,478,729.22
+mebel        Şəki                     1,477,328.73
+ərzaq        Bakı, Nərimanov          1,502,448.67
+ərzaq        Gəncə                    1,512,357.14
+ərzaq        Sumqayıt                 1,492,961.99
+ərzaq        Şəki                     1,512,773.56
+
+JSON: D:\de-w1-0321945\results\pandas_summary.json
+CSV:  D:\de-w1-0321945\results\pandas_groups.csv

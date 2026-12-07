@@ -1,0 +1,46 @@
+PS D:\de-w1-0321945> whoami
+win-bqb9rr6cjhg\user
+PS D:\de-w1-0321945> date
+2026-12-07 12:29:01
+PS D:\de-w1-0321945> Write-Output "Tələbə ID: 0321945"
+Tələbə ID: 0321945
+
+PS D:\de-w1-0321945> python src\duckdb_aggregation.py
+CSV: D:\de-w1-0321945\data\sales_321945.csv
+DuckDB threads: default
+
+Sətir sayı:                 1,082,455
+Ədədə çevrilməyən sətir:    3,265
+Ümumi məbləğ:               35,889,047.02
+Keçid vaxtı:                0.288 s
+Pik RSS:                    120.73 MB
+
+category     store                    total_amount       rows
+----------------------------------------------------------------
+avto         Bakı, Nərimanov          1,506,047.52     45,376
+avto         Gəncə                    1,514,307.72     45,329
+avto         Sumqayıt                 1,475,927.34     44,837
+avto         Şəki                     1,487,834.20     45,143
+idman        Bakı, Nərimanov          1,475,398.19     44,945
+idman        Gəncə                    1,499,337.84     44,917
+idman        Sumqayıt                 1,502,976.22     45,267
+idman        Şəki                     1,507,798.78     45,170
+kitab        Bakı, Nərimanov          1,504,404.74     45,246
+kitab        Gəncə                    1,501,293.31     45,319
+kitab        Sumqayıt                 1,486,628.56     44,958
+kitab        Şəki                     1,495,435.68     45,300
+kosmetika    Bakı, Nərimanov          1,502,644.89     45,169
+kosmetika    Gəncə                    1,485,877.74     44,911
+kosmetika    Sumqayıt                 1,510,308.07     45,248
+kosmetika    Şəki                     1,473,408.57     44,711
+mebel        Bakı, Nərimanov          1,495,584.82     44,884
+mebel        Gəncə                    1,487,233.52     45,261
+mebel        Sumqayıt                 1,478,729.22     44,901
+mebel        Şəki                     1,477,328.73     44,973
+ərzaq        Bakı, Nərimanov          1,502,448.67     44,995
+ərzaq        Gəncə                    1,512,357.14     45,394
+ərzaq        Sumqayıt                 1,492,961.99     45,089
+ərzaq        Şəki                     1,512,773.56     45,112
+
+JSON: D:\de-w1-0321945\results\duckdb_summary.json
+CSV:  D:\de-w1-0321945\results\duckdb_groups.csv

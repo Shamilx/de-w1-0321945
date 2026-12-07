@@ -1,0 +1,22 @@
+PS D:\de-w1-0321945> whoami
+win-bqb9rr6cjhg\user
+PS D:\de-w1-0321945> date
+2026-12-07 12:26:04
+PS D:\de-w1-0321945> Write-Output "Tələbə ID: 0321945"
+Tələbə ID: 0321945
+
+PS D:\de-w1-0321945> Get-Item data\sales_321945.csv | Select-Object Name,Length
+
+Name               Length
+----               ------
+sales_321945.csv 46120001
+PS D:\de-w1-0321945> (Get-Content data\sales_321945.csv | Measure-Object -Line).Lines
+1082456
+PS D:\de-w1-0321945> Get-Content data\sales_321945.csv -TotalCount 5
+id,category,store,amount,sold_at
+1,idman,Sumqayıt,10.46,2026-06-25
+2,avto,Şəki,11.65,2026-05-26
+3,kitab,Sumqayıt,4.17,2026-08-20
+4,idman,Gəncə,125.62,2026-11-16
+PS D:\de-w1-0321945> Select-String -Pattern '"Bakı, Nərimanov"' -List
+5,idman,"Bakı, Nərimanov",9.05,2026-03-11

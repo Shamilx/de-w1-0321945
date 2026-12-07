@@ -1,0 +1,4 @@
+method,label,row_count,unconvertible_rows,grand_total,elapsed_seconds,peak_rss_mb,tracemalloc_peak_mb,group_count,max_abs_group_difference,rounded_group_mismatches
+python_stream,Python stream,1082455,3265,35889047.02,4.8241,47.58,0.08,24,0.0,0
+pandas_chunksize,pandas chunksize,1082455,3265,35889047.02,2.7334,173.4,,24,0.0,0
+duckdb,DuckDB,1082455,3265,35889047.02,0.2882,120.73,,24,0.0,0

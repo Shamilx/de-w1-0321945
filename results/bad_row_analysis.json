@@ -1,0 +1,82 @@
+{
+  "csv": "D:\\de-w1-0321945\\data\\sales_321945.csv",
+  "row_count": 1082455,
+  "bad_row_count": 3265,
+  "bad_rows_percentage": 0.3016,
+  "bad_amount_sum": 108300.85,
+  "bad_amount_average": 33.17,
+  "total_corrected": 35889047.02,
+  "total_if_dropped": 35780746.17,
+  "difference": 108300.85,
+  "difference_percentage": 0.3018,
+  "max_group_difference": {
+    "group": "idman | Gəncə",
+    "difference": 5327.87
+  },
+  "group_differences": {
+    "idman | Sumqayıt": 4106.0,
+    "avto | Şəki": 4061.3,
+    "kitab | Sumqayıt": 5012.48,
+    "idman | Gəncə": 5327.87,
+    "idman | Bakı, Nərimanov": 4080.23,
+    "mebel | Gəncə": 4572.34,
+    "mebel | Şəki": 3774.98,
+    "avto | Gəncə": 4061.26,
+    "kosmetika | Şəki": 4723.23,
+    "mebel | Bakı, Nərimanov": 4216.97,
+    "avto | Sumqayıt": 4597.74,
+    "kosmetika | Sumqayıt": 3795.97,
+    "kosmetika | Gəncə": 5252.88,
+    "kitab | Şəki": 4561.34,
+    "ərzaq | Şəki": 4207.11,
+    "avto | Bakı, Nərimanov": 4492.64,
+    "mebel | Sumqayıt": 4380.79,
+    "kitab | Bakı, Nərimanov": 5276.98,
+    "ərzaq | Gəncə": 4959.18,
+    "ərzaq | Sumqayıt": 3606.47,
+    "kosmetika | Bakı, Nərimanov": 4257.3,
+    "ərzaq | Bakı, Nərimanov": 5041.16,
+    "idman | Şəki": 4705.29,
+    "kitab | Gəncə": 5229.34
+  },
+  "quoted_comma_store_rows": 270615,
+  "quoted_comma_amount_rows": 3265,
+  "raw_example_with_comma_store": "5,idman,\"Bakı, Nərimanov\",9.05,2026-03-11",
+  "examples": [
+    {
+      "id": "21",
+      "category": "kosmetika",
+      "store": "Gəncə",
+      "amount": "7,25",
+      "sold_at": "2026-05-13"
+    },
+    {
+      "id": "818",
+      "category": "kosmetika",
+      "store": "Bakı, Nərimanov",
+      "amount": "10,16",
+      "sold_at": "2026-03-16"
+    },
+    {
+      "id": "903",
+      "category": "avto",
+      "store": "Gəncə",
+      "amount": "38,57",
+      "sold_at": "2026-07-26"
+    },
+    {
+      "id": "1175",
+      "category": "avto",
+      "store": "Gəncə",
+      "amount": "43,84",
+      "sold_at": "2026-03-17"
+    },
+    {
+      "id": "1609",
+      "category": "ərzaq",
+      "store": "Sumqayıt",
+      "amount": "3,63",
+      "sold_at": "2026-09-07"
+    }
+  ]
+}

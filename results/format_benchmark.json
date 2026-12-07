@@ -1,0 +1,234 @@
+{
+  "csv_path": "D:\\de-w1-0321945\\data\\sales_321945.csv",
+  "row_count": 1082455,
+  "repeats": 3,
+  "warmup": 1,
+  "size_definition": "MB = 10^6 bayt",
+  "formats": {
+    "csv": {
+      "label": "CSV",
+      "size_mb": 46.12,
+      "write": null,
+      "full_read": {
+        "mean_seconds": 2.048,
+        "stdev_seconds": 0.0528,
+        "runs_seconds": [
+          2.1059,
+          2.0356,
+          2.0026
+        ]
+      },
+      "amount_read": {
+        "mean_seconds": 2.0343,
+        "stdev_seconds": 0.0257,
+        "runs_seconds": [
+          2.018,
+          2.021,
+          2.0639
+        ]
+      },
+      "row_count": 1082455,
+      "total_amount": 35889047.02
+    },
+    "jsonl": {
+      "label": "JSON Lines",
+      "size_mb": 99.69,
+      "write": {
+        "mean_seconds": 12.683,
+        "stdev_seconds": 0.683,
+        "runs_seconds": [
+          13.4701,
+          12.3335,
+          12.2455
+        ]
+      },
+      "full_read": {
+        "mean_seconds": 6.9631,
+        "stdev_seconds": 0.7281,
+        "runs_seconds": [
+          7.6104,
+          7.1041,
+          6.1749
+        ]
+      },
+      "amount_read": {
+        "mean_seconds": 6.315,
+        "stdev_seconds": 0.2036,
+        "runs_seconds": [
+          6.105,
+          6.5116,
+          6.3284
+        ]
+      },
+      "row_count": 1082455,
+      "total_amount": 35889047.02
+    },
+    "parquet_snappy": {
+      "label": "Parquet (snappy)",
+      "size_mb": 9.85,
+      "write": {
+        "mean_seconds": 1.3925,
+        "stdev_seconds": 0.0311,
+        "runs_seconds": [
+          1.3886,
+          1.3636,
+          1.4254
+        ]
+      },
+      "full_read": {
+        "mean_seconds": 0.0463,
+        "stdev_seconds": 0.0026,
+        "runs_seconds": [
+          0.0462,
+          0.0439,
+          0.049
+        ]
+      },
+      "amount_read": {
+        "mean_seconds": 0.0063,
+        "stdev_seconds": 0.0002,
+        "runs_seconds": [
+          0.0064,
+          0.0061,
+          0.0063
+        ]
+      },
+      "row_count": 1082455,
+      "total_amount": 35889047.02
+    },
+    "parquet_zstd": {
+      "label": "Parquet (zstd)",
+      "size_mb": 6.4,
+      "write": {
+        "mean_seconds": 1.2955,
+        "stdev_seconds": 0.01,
+        "runs_seconds": [
+          1.2915,
+          1.2882,
+          1.3069
+        ]
+      },
+      "full_read": {
+        "mean_seconds": 0.0454,
+        "stdev_seconds": 0.002,
+        "runs_seconds": [
+          0.0476,
+          0.0438,
+          0.0447
+        ]
+      },
+      "amount_read": {
+        "mean_seconds": 0.0066,
+        "stdev_seconds": 0.0002,
+        "runs_seconds": [
+          0.0067,
+          0.0069,
+          0.0064
+        ]
+      },
+      "row_count": 1082455,
+      "total_amount": 35889047.02
+    }
+  },
+  "total_amount_check": {
+    "rounded_totals": {
+      "csv": 35889047.02,
+      "jsonl": 35889047.02,
+      "parquet_snappy": 35889047.02,
+      "parquet_zstd": 35889047.02
+    },
+    "all_equal": true
+  },
+  "parquet_metadata": {
+    "snappy": {
+      "file": "D:\\de-w1-0321945\\outputs\\sales_snappy.parquet",
+      "size_mb": 9.85,
+      "row_count": 1082455,
+      "row_group_count": 5,
+      "created_by": "parquet-cpp-arrow version 25.0.1",
+      "serialized_size_bytes": 3443,
+      "amount_statistics_per_row_group": [
+        {
+          "row_group": 0,
+          "row_count": 250000,
+          "compression": "SNAPPY",
+          "amount_min": 0.18,
+          "amount_max": 1483.38
+        },
+        {
+          "row_group": 1,
+          "row_count": 250000,
+          "compression": "SNAPPY",
+          "amount_min": 0.17,
+          "amount_max": 2531.36
+        },
+        {
+          "row_group": 2,
+          "row_count": 250000,
+          "compression": "SNAPPY",
+          "amount_min": 0.17,
+          "amount_max": 2304.34
+        },
+        {
+          "row_group": 3,
+          "row_count": 250000,
+          "compression": "SNAPPY",
+          "amount_min": 0.29,
+          "amount_max": 2333.92
+        },
+        {
+          "row_group": 4,
+          "row_count": 82455,
+          "compression": "SNAPPY",
+          "amount_min": 0.38,
+          "amount_max": 1469.42
+        }
+      ]
+    },
+    "zstd": {
+      "file": "D:\\de-w1-0321945\\outputs\\sales_zstd.parquet",
+      "size_mb": 6.4,
+      "row_count": 1082455,
+      "row_group_count": 5,
+      "created_by": "parquet-cpp-arrow version 25.0.1",
+      "serialized_size_bytes": 3433,
+      "amount_statistics_per_row_group": [
+        {
+          "row_group": 0,
+          "row_count": 250000,
+          "compression": "ZSTD",
+          "amount_min": 0.18,
+          "amount_max": 1483.38
+        },
+        {
+          "row_group": 1,
+          "row_count": 250000,
+          "compression": "ZSTD",
+          "amount_min": 0.17,
+          "amount_max": 2531.36
+        },
+        {
+          "row_group": 2,
+          "row_count": 250000,
+          "compression": "ZSTD",
+          "amount_min": 0.17,
+          "amount_max": 2304.34
+        },
+        {
+          "row_group": 3,
+          "row_count": 250000,
+          "compression": "ZSTD",
+          "amount_min": 0.29,
+          "amount_max": 2333.92
+        },
+        {
+          "row_group": 4,
+          "row_count": 82455,
+          "compression": "ZSTD",
+          "amount_min": 0.38,
+          "amount_max": 1469.42
+        }
+      ]
+    }
+  }
+}

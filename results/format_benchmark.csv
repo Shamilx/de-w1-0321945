@@ -1,0 +1,5 @@
+format,size_mb,write_mean_seconds,write_stdev_seconds,full_read_mean_seconds,full_read_stdev_seconds,amount_read_mean_seconds,amount_read_stdev_seconds,row_count,total_amount
+CSV,46.12,,,2.048,0.0528,2.0343,0.0257,1082455,35889047.02
+JSON Lines,99.69,12.683,0.683,6.9631,0.7281,6.315,0.2036,1082455,35889047.02
+Parquet (snappy),9.85,1.3925,0.0311,0.0463,0.0026,0.0063,0.0002,1082455,35889047.02
+Parquet (zstd),6.4,1.2955,0.01,0.0454,0.002,0.0066,0.0002,1082455,35889047.02

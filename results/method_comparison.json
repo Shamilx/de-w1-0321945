@@ -1,0 +1,52 @@
+{
+  "reference_method": "python_stream",
+  "rounding_decimals": 2,
+  "methods": [
+    {
+      "method": "python_stream",
+      "label": "Python stream",
+      "row_count": 1082455,
+      "unconvertible_rows": 3265,
+      "grand_total": 35889047.02,
+      "elapsed_seconds": 4.8241,
+      "peak_rss_mb": 47.58,
+      "tracemalloc_peak_mb": 0.08,
+      "group_count": 24,
+      "missing_groups": [],
+      "max_abs_group_difference": 0.0,
+      "rounded_group_mismatches": 0
+    },
+    {
+      "method": "pandas_chunksize",
+      "label": "pandas chunksize",
+      "row_count": 1082455,
+      "unconvertible_rows": 3265,
+      "grand_total": 35889047.02,
+      "elapsed_seconds": 2.7334,
+      "peak_rss_mb": 173.4,
+      "tracemalloc_peak_mb": null,
+      "group_count": 24,
+      "missing_groups": [],
+      "max_abs_group_difference": 0.0,
+      "rounded_group_mismatches": 0
+    },
+    {
+      "method": "duckdb",
+      "label": "DuckDB",
+      "row_count": 1082455,
+      "unconvertible_rows": 3265,
+      "grand_total": 35889047.02,
+      "elapsed_seconds": 0.2882,
+      "peak_rss_mb": 120.73,
+      "tracemalloc_peak_mb": null,
+      "group_count": 24,
+      "missing_groups": [],
+      "max_abs_group_difference": 0.0,
+      "rounded_group_mismatches": 0
+    }
+  ],
+  "all_row_counts_equal": true,
+  "all_bad_row_counts_equal": true,
+  "all_grand_totals_equal": true,
+  "all_groups_equal_rounded": true
+}

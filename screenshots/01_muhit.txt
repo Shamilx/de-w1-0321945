@@ -1,0 +1,20 @@
+PS D:\de-w1-0321945> whoami
+win-bqb9rr6cjhg\user
+PS D:\de-w1-0321945> date
+2026-12-07 12:25:49
+PS D:\de-w1-0321945> Write-Output "Tələbə ID: 0321945"
+Tələbə ID: 0321945
+
+PS D:\de-w1-0321945> python --version
+Python 3.13.2
+PS D:\de-w1-0321945> python -m pip list --disable-pip-version-check | Select-Object -First 10
+Package                   Version
+------------------------- ------------
+absl-py                   2.5.1
+aiodns                    4.0.4
+aiofiles                  25.1.0
+aiohappyeyeballs          2.6.1
+aiohttp                   3.13.3
+aiosignal                 1.4.0
+altair                    6.2.1
+annotated-doc             0.0.7
