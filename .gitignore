@@ -1,0 +1,28 @@
+# Xam verilənlər və generasiya olunmuş böyük fayllar.
+# Bunlar repoya yüklənmir: həm ölçü böyükdür, həm də generatorla yenidən yaradıla bilər.
+data/*
+!data/.gitkeep
+outputs/*
+!outputs/.gitkeep
+sales_*.csv
+*.jsonl
+*.parquet
+*.csv.gz
+
+# Python-un müvəqqəti faylları
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Əməliyyat sistemi və redaktor faylları
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Log faylları
+*.log
